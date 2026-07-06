@@ -1,0 +1,50 @@
+{
+  "intents": [
+    {
+      "tag": "office_time",
+      "patterns": [
+        "office timing",
+        "office hours",
+        "when does office open"
+      ],
+      "response": "Office timing is 9 AM to 6 PM."
+    },
+
+    {
+      "tag": "leave_policy",
+      "patterns": [
+        "leave policy",
+        "how many leaves",
+        "paid leave"
+      ],
+      "response": "Employees receive 20 paid leaves annually."
+    },
+
+    {
+      "tag": "work_from_home",
+      "patterns": [
+        "work from home",
+        "remote work",
+        "can i work remotely"
+      ],
+      "response": "Remote work is allowed with manager approval."
+    },
+    {
+  "tag": "salary_date",
+  "patterns": [
+    "salary date",
+    "when will salary be credited",
+    "salary payment"
+  ],
+  "response": "Salary is credited on the last working day of each month."
+},{
+  "tag": "holiday_list",
+  "patterns": [
+    "holiday list",
+    "company holidays",
+    "upcoming holidays"
+  ],
+  "response": "The holiday list is available on the employee portal."
+}
+  ]
+}
